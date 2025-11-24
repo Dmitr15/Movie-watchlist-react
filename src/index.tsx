@@ -5,7 +5,7 @@ import './styles/reset.css';
 import './styles/vars.css';
 import './index.css';
 
-const root = createRoot(document.getElementById('root'));
+const root = createRoot(document.getElementById('root') as HTMLElement);
 root.render(
     <React.StrictMode>
         <App />
