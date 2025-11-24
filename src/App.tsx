@@ -7,7 +7,6 @@ const App = () => {
     return (
         <div className="app">
             <ThemeToggle />
-            <h1 className="app-title">Movie Watchlist</h1>
             <Todo />
         </div>
     );
