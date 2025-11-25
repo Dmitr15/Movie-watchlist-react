@@ -352,7 +352,7 @@ button {
 }
 
 .todo-group {
-  background: var(--color-background);
+  background: var(--color-white);
   border-radius: 8px;
   padding: 16px;
   border: 1px solid var(--color-border);
@@ -374,7 +374,7 @@ button {
   font-size: 14px;
   font-weight: 400;
   color: var(--color-placeholder);
-  background: var(--color-border);
+  background: var(--color-white);
   padding: 2px 8px;
   border-radius: 12px;
 }
@@ -403,4 +403,103 @@ button {
   background: var(--color-background);
   color: var(--color-text);
   font-size: 14px;
+}
+
+/* Стили для роутинга */
+.todo__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.todo__back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-text);
+  text-decoration: none;
+  font-size: 14px;
+  padding: 8px 12px;
+  border: 1px solid var(--color-border);
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.todo__back-button:hover {
+  background: var(--color-border);
+  text-decoration: none;
+}
+
+.todo__back-button svg {
+  width: 16px;
+  height: 16px;
+}
+
+.todo__count {
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--color-placeholder);
+  margin-left: 8px;
+}
+
+.todo__empty-state {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.todo__empty-state .button {
+  margin-top: 16px;
+}
+
+/* Стили для ссылок жанров */
+.todo-group__title-link {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.todo-group__title-link:hover {
+  text-decoration: none;
+}
+
+.todo-group__title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  transition: color 0.2s ease;
+  margin: 0 0 12px 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.todo-group__title:hover {
+  color: var(--color-primary);
+}
+
+.todo-group__icon {
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.todo-group:hover .todo-group__icon {
+  opacity: 1;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .todo__header {
+    flex-direction: column;
+    gap: 16px;
+    align-items: flex-start;
+  }
+  
+  .todo-group__icon {
+    opacity: 1;
+  }
+}
+
+.genre-label{
+  background-color: var(--color-white);
 }
