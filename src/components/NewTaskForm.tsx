@@ -21,7 +21,7 @@ const NewTaskForm: React.FC<Props> = ({ addTask }) => {
 
   return (
     <form onSubmit={handleSubmit} className="todo__form" data-js-todo-new-task-form>
-      <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
+      <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap', flex:1 }}>
         <input
           type="text"
           value={taskTitle}

@@ -33,7 +33,7 @@ const TodoList: React.FC<Props> = ({ todos, onDelete, onToggle, onEdit, onSave, 
               // Статический заголовок без ссылки
               <h3 className="todo-group__title todo-group__title--static">
                 {genre} 
-                <span className="todo-group__count">({genreTodos.length})</span>
+                {/* <span className="todo-group__count">({genreTodos.length})</span> */}
               </h3>
             ) : (
               // Кликабельный заголовок со ссылкой
@@ -44,7 +44,7 @@ const TodoList: React.FC<Props> = ({ todos, onDelete, onToggle, onEdit, onSave, 
                 
                 <h3 className="todo-group__title">
                   {genre} 
-                  <span className="todo-group__count">({genreTodos.length})</span>
+                  {/* <span className="todo-group__count">({genreTodos.length})</span> */}
                   <svg 
                     width="16" 
                     height="16" 
