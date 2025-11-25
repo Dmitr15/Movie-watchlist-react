@@ -191,7 +191,9 @@ button {
 
 .todo__form {
   display: flex;
+  justify-content: space-between;
   column-gap: 16px;
+  max-width: 100%;
 }
 
 .todo__info {
@@ -226,13 +228,13 @@ button {
   }
 }
 
-.todo__list {
+/* .todo__list {
   --todoListRowGap: 8px;
 
   display: grid;
   row-gap: var(--todoListRowGap);
   padding-left: 0%;
-}
+} */
 
 .todo__empty-message {
   text-align: center;
@@ -339,4 +341,66 @@ button {
 
 .todo-item__delete-button {
   opacity: 0;
+}
+
+
+/* Стили для группировки */
+.todo__list-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.todo-group {
+  background: var(--color-background);
+  border-radius: 8px;
+  padding: 16px;
+  border: 1px solid var(--color-border);
+}
+
+.todo-group__title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-text);
+  margin: 0 0 12px 0;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--color-border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.todo-group__count {
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--color-placeholder);
+  background: var(--color-border);
+  padding: 2px 8px;
+  border-radius: 12px;
+}
+
+/* Адаптация существующих стилей */
+.todo__list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+}
+
+/* Стили для редактирования */
+.todo-item__edit-container {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  flex: 1;
+}
+
+.todo-item__edit-select {
+  padding: 8px;
+  border: 1px solid var(--color-border);
+  border-radius: 4px;
+  background: var(--color-background);
+  color: var(--color-text);
+  font-size: 14px;
 }
