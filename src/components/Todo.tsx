@@ -11,11 +11,7 @@ const Todo: React.FC = () => {
     addTodo,
     deleteTodo,
     toggleCheckedState,
-    startEditing,
-    cancelEditing,
-    updateTodoTitle,
     setSearchQuery,
-    editingItemId,
   } = useTodoState()
 
   return (
@@ -28,10 +24,6 @@ const Todo: React.FC = () => {
         todos={todos}
         onDelete={deleteTodo}
         onToggle={toggleCheckedState}
-        onEdit={startEditing}
-        onSave={updateTodoTitle}
-        onCancel={cancelEditing}
-        editingItemId={editingItemId}
       />
     </div>
   )

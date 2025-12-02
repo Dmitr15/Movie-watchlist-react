@@ -8,13 +8,9 @@ type Props = {
   todos: GroupedTodos
   onDelete: (id: string) => void
   onToggle: (id: string) => void
-  onEdit: (id: string) => void
-  onSave: (id: string, title: string, genre?: string) => void
-  onCancel: (id: string) => void
-  editingItemId?: string | null
 }
 
-const TodoList: React.FC<Props> = ({ todos, onDelete, onToggle, onEdit, onSave, onCancel, editingItemId }) => {
+const TodoList: React.FC<Props> = ({ todos, onDelete, onToggle }) => {
   const totalMovies = Object.values(todos).flat().length
 
   if (totalMovies === 0) {
@@ -24,27 +20,21 @@ const TodoList: React.FC<Props> = ({ todos, onDelete, onToggle, onEdit, onSave, 
   return (
     <div className="todo__list-container">
       {Object.entries(todos).map(([genre, genreTodos]) => {
-        // Не создаем ссылку для жанра "Без жанра"
         const isUncategorized = genre === UNCATEGORIZED_GENRE
         
         return (
           <div key={genre} className="todo-group">
             {isUncategorized ? (
-              // Статический заголовок без ссылки
               <h3 className="todo-group__title todo-group__title--static">
                 {genre} 
-                {/* <span className="todo-group__count">({genreTodos.length})</span> */}
               </h3>
             ) : (
-              // Кликабельный заголовок со ссылкой
               <Link 
                 to={`/genre/${encodeURIComponent(genre)}`} 
                 className="todo-group__title-link"
               >
-                
                 <h3 className="todo-group__title">
                   {genre} 
-                  {/* <span className="todo-group__count">({genreTodos.length})</span> */}
                   <svg 
                     width="16" 
                     height="16" 
@@ -70,10 +60,6 @@ const TodoList: React.FC<Props> = ({ todos, onDelete, onToggle, onEdit, onSave, 
                   todo={todo}
                   onDelete={onDelete}
                   onToggle={onToggle}
-                  onEdit={onEdit}
-                  onSave={onSave}
-                  onCancel={onCancel}
-                  isEditing={editingItemId === todo.id}
                 />
               ))}
             </ul>

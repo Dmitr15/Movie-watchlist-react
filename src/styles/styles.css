@@ -27,9 +27,8 @@ button {
   transition-duration: var(--transition-duration);
 }
 
-.genre{
+.genre {
   background-color: var(--color-white);
-
 }
 
 :focus-visible {
@@ -68,6 +67,7 @@ button {
 }
 
 .field__input {
+  padding-left: 10px;
   --fieldInputPaddingX: 16px;
   --fieldSearchIconSize: 16px;
 
@@ -113,18 +113,6 @@ button {
   border: none;
   flex-shrink: 0;
   border-radius: inherit;
-
-  &:hover {
-    background-color: var(--color-dark-1);
-  }
-
-  &:active {
-    scale: 1.05;
-  }
-
-  * {
-    pointer-events: none;
-  }
 }
 
 .todo-item__checkbox {
@@ -157,7 +145,7 @@ button {
     translate: -50% -50%;
     width: 16px;
     height: 16px;
-    background: url(C:\Users\dovsy\Documents\Frontend\2025\lab-3-react\src\assets\si_check-line.png)
+    background: url(C:\Users\dovsy\Documents\Frontend\2025\lab-3-react\src\assets\icons8-ok-48.png)
       center/contain no-repeat;
     color: black;
   }
@@ -228,14 +216,6 @@ button {
   }
 }
 
-/* .todo__list {
-  --todoListRowGap: 8px;
-
-  display: grid;
-  row-gap: var(--todoListRowGap);
-  padding-left: 0%;
-} */
-
 .todo__empty-message {
   text-align: center;
   color: var(--color-text);
@@ -254,8 +234,8 @@ button {
   display: inline-flex;
   justify-content: center;
   align-items: center;
-  width: 36px;
-  height: 36px;
+  width: 44px;
+  height: 44px;
   padding: 0;
   background-color: transparent;
   border: none;
@@ -343,8 +323,6 @@ button {
   opacity: 0;
 }
 
-
-/* Стили для группировки */
 .todo__list-container {
   display: flex;
   flex-direction: column;
@@ -359,15 +337,6 @@ button {
 }
 
 .todo-group__title {
-  /* font-size: 18px;
-  font-weight: 600;
-  color: var(--color-text);
-  margin: 0 0 12px 0;
-  padding-bottom: 8px;
-  border-bottom: 1px solid var(--color-border);
-  display: flex;
-  justify-content: space-between;
-  align-items: center; */
   display: flex;
   align-items: center;
   gap: 8px;
@@ -380,12 +349,6 @@ button {
 }
 
 .todo-group__count {
-  /* font-size: 14px;
-  font-weight: 400;
-  color: var(--color-placeholder);
-  background: var(--color-white);
-  padding: 2px 8px;
-  border-radius: 12px; */
   font-size: 14px;
   font-weight: 400;
   color: var(--color-placeholder);
@@ -395,7 +358,6 @@ button {
   white-space: nowrap;
 }
 
-/* Адаптация существующих стилей */
 .todo__list {
   display: flex;
   flex-direction: column;
@@ -404,10 +366,8 @@ button {
   padding: 0;
 }
 
-/* Стили для редактирования */
 .todo-item__edit-container {
   display: flex;
-  /* flex-direction: column; */
   gap: 8px;
   flex: 1;
 }
@@ -421,7 +381,6 @@ button {
   font-size: 14px;
 }
 
-/* Стили для роутинга */
 .todo__header {
   display: flex;
   justify-content: space-between;
@@ -468,7 +427,6 @@ button {
   margin-top: 16px;
 }
 
-/* Стили для ссылок жанров */
 .todo-group__title-link {
   text-decoration: none;
   color: inherit;
@@ -503,19 +461,22 @@ button {
   opacity: 1;
 }
 
-/* Адаптивность */
 @media (max-width: 768px) {
   .todo__header {
     flex-direction: column;
     gap: 16px;
     align-items: flex-start;
   }
-  
+
   .todo-group__icon {
     opacity: 1;
   }
 }
 
-.genre-label{
+.genre-label {
   background-color: var(--color-white);
+}
+
+.title-edit {
+  width: 96.5%;
 }
